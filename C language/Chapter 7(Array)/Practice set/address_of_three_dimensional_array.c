@@ -11,7 +11,7 @@ int main(){
                 printf("%u ",arr[i][j][k]);
             }
         }
-    
+     
     }
     
     return 0;
